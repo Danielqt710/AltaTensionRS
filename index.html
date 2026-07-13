@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alta Tensión RS</title>
+    <meta name="description" content="Página web sencilla para presentar la empresa y sus servicios." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <a class="brand" href="#inicio">Alta Tensión RS</a>
+        <div class="nav-links">
+          <a href="#empresa">Empresa</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </nav>
+
+      <section id="inicio" class="hero-content container">
+        <div>
+          <p class="eyebrow">Soluciones eléctricas confiables</p>
+          <h1>Tu empresa, con una imagen profesional en línea.</h1>
+          <p class="hero-text">
+            Creamos una presentación sencilla y elegante para mostrar quién eres,
+            qué haces y cómo contactarte.
+          </p>
+          <a class="btn-primary" href="#contacto">Solicitar información</a>
+        </div>
+        <div class="hero-card">
+          <h3>¿Qué incluye esta web?</h3>
+          <ul>
+            <li>Inicio con mensaje claro</li>
+            <li>Información sobre la empresa</li>
+            <li>Servicios y beneficios</li>
+            <li>Formulario de contacto</li>
+          </ul>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="empresa" class="section container">
+        <div class="section-heading">
+          <p class="eyebrow">Sobre nosotros</p>
+          <h2>Una empresa enfocada en confianza, calidad y servicio.</h2>
+        </div>
+        <div class="grid two-columns">
+          <p>
+            Alta Tensión RS nace para ofrecer soluciones orientadas a las necesidades
+            de cada cliente, con compromiso, responsabilidad y atención cercana.
+          </p>
+          <p>
+            Esta primera versión está pensada para presentar la empresa de forma clara,
+            profesional y fácil de actualizar cuando quieras crecer con nuevas secciones.
+          </p>
+        </div>
+      </section>
+
+      <section id="servicios" class="section alt-bg">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Servicios</p>
+            <h2>Todo lo necesario para una web inicial sólida.</h2>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <h3>Presentación profesional</h3>
+              <p>Una portada atractiva para dar la mejor primera impresión.</p>
+            </article>
+            <article class="card">
+              <h3>Información clara</h3>
+              <p>Secciones para explicar quiénes son y qué ofrecen.</p>
+            </article>
+            <article class="card">
+              <h3>Contacto directo</h3>
+              <p>Un canal simple para que los clientes puedan escribirte.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="section container">
+        <div class="section-heading">
+          <p class="eyebrow">Contacto</p>
+          <h2>Hablemos de tu próximo paso.</h2>
+        </div>
+        <div class="contact-box">
+          <div>
+            <h3>¿Quieres hacer crecer la web?</h3>
+            <p>Podemos añadir luego un login, una administración y control de inventario.</p>
+          </div>
+          <form>
+            <input type="text" placeholder="Tu nombre" />
+            <input type="email" placeholder="Tu correo" />
+            <textarea placeholder="Escribe tu mensaje"></textarea>
+            <button class="btn-primary" type="button">Enviar</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Alta Tensión RS. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
